@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .card {
+    display: inline-block;
+    padding: 15px 20px;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  }
+  
+  .card.prime {
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+  }
+  
+  .card.perfect {
+    background: linear-gradient(135deg, #28a745, #85e085);
+  }
+  
